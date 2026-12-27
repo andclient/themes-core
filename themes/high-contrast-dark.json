@@ -1,0 +1,10 @@
+{
+  "id": "high-contrast-dark",
+  "name": "High Contrast Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#000000",
+    "bg_surface": "#0a0a0a",
+    "accent": "#00e5ff"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "midnight-dark",
+  "name": "Midnight Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#090b16",
+    "bg_surface": "#101426",
+    "accent": "#818cf8"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-dark",
+  "name": "Obsidian Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#0b0e14",
+    "bg_surface": "#11161f",
+    "accent": "#38bdf8"
+  }
+}

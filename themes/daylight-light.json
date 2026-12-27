@@ -1,0 +1,10 @@
+{
+  "id": "daylight-light",
+  "name": "Daylight Light",
+  "polarity": "light",
+  "colors": {
+    "bg_canvas": "#fafaf9",
+    "bg_surface": "#ffffff",
+    "accent": "#2563eb"
+  }
+}

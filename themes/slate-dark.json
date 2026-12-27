@@ -1,0 +1,10 @@
+{
+  "id": "slate-dark",
+  "name": "Slate Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#0f172a",
+    "bg_surface": "#162033",
+    "accent": "#38bdf8"
+  }
+}

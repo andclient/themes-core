@@ -1,0 +1,21 @@
+{
+  "id": "themes-core",
+  "kind": "theme",
+  "name": "Core Theme Pack",
+  "version": "0.1.0",
+  "description": "Nine balanced dark, light, and high-contrast themes with crisp borders and grid contrast tokens.",
+  "author": "Unstring",
+  "license": "MIT OR Apache-2.0",
+  "repo_url": "https://github.com/andclient/themes-core",
+  "homepage": "https://aaclient.cc.cd/marketplace",
+  "min_app_version": "0.1.0",
+  "categories": [
+    "theme",
+    "dark",
+    "light",
+    "high-contrast"
+  ],
+  "capabilities": [
+    "themes"
+  ]
+}

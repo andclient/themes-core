@@ -1,0 +1,10 @@
+{
+  "id": "carbon-dark",
+  "name": "Carbon Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#121212",
+    "bg_surface": "#181818",
+    "accent": "#60a5fa"
+  }
+}

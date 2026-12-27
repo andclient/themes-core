@@ -1,0 +1,10 @@
+{
+  "id": "forest-dark",
+  "name": "Forest Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#0b1410",
+    "bg_surface": "#111e18",
+    "accent": "#34d399"
+  }
+}

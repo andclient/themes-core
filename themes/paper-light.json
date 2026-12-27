@@ -1,0 +1,10 @@
+{
+  "id": "paper-light",
+  "name": "Paper Light",
+  "polarity": "light",
+  "colors": {
+    "bg_canvas": "#f7f8fa",
+    "bg_surface": "#ffffff",
+    "accent": "#0284c7"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ocean-dark",
+  "name": "Ocean Dark",
+  "polarity": "dark",
+  "colors": {
+    "bg_canvas": "#07131a",
+    "bg_surface": "#0d1d26",
+    "accent": "#22d3ee"
+  }
+}
